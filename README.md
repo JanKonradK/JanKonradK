@@ -19,7 +19,7 @@ I build models that report calibrated uncertainty, and local-first software desi
 - Known weak spot, documented in the model card: InterCity trains (4.45 min MAE, ~70% coverage).
 
 **[Memoria](https://github.com/JanKonradK/Memoria)** — local-first planner and sync engine · [overview](https://jankonradk.github.io/#memoria)
-- A planner for recurring resets, capped resources and deadlines across time zones; tried by about 50 people on Windows and Android.
+- A local-first planner for recurring schedules, limits and deadlines across time zones; tried by about 50 people on Windows and Android.
 - Per-row Hybrid Logical Clock merge (`shared/src/hlc.ts`); the Rust/Tauri host runs the same TypeScript merge rules in QuickJS, so there is one implementation.
 - Encrypted LAN sync: X25519 → HKDF-SHA256 → XChaCha20-Poly1305 (`lan.rs`); an optional Cloudflare Durable Objects relay only ever sees ciphertext.
 - Ed25519-signed updates; 186 test and spec files (Vitest, Playwright with axe-core, `cargo test`).
